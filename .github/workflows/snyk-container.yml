@@ -24,6 +24,5 @@ jobs:
             -e SNYK_TOKEN=${{ secrets.SNYK_TOKEN }} \
             -e SNYK_INTEGRATION_NAME=GITHUB_ACTIONS \
             -e SNYK_INTEGRATION_VERSION=docker \
-            --platform linux/amd64 \
             snyk/snyk:docker \
             snyk container test ubuntu:latest
